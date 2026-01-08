@@ -1,0 +1,55 @@
+{
+  "screening_criteria": {
+    "min_market_cap": 10000000000,
+    "min_avg_volume": 1000000,
+    "min_rsi": 25,
+    "max_rsi": 75,
+    "sentiment_threshold": 0.3
+  },
+  "options_criteria": {
+    "min_dte": 25,
+    "max_dte": 50,
+    "preferred_dte": 35,
+    "min_delta_csp": 0.25,
+    "max_delta_csp": 0.40,
+    "min_delta_cc": 0.25,
+    "max_delta_cc": 0.35,
+    "min_premium_pct": 1.5,
+    "min_iv_percentile": 40
+  },
+  "scoring_weights": {
+    "fundamental": 0.35,
+    "technical": 0.30,
+    "sentiment": 0.20,
+    "options_metrics": 0.15
+  },
+  "capital_management": {
+    "default_min_capital": 1000,
+    "default_max_capital_per_trade": 10000,
+    "max_sector_allocation": 0.30,
+    "max_single_position": 0.15,
+    "reserve_cash_pct": 0.10
+  },
+  "risk_profiles": {
+    "conservative": {
+      "min_pop": 70,
+      "max_delta": 0.30,
+      "min_fundamental_score": 70
+    },
+    "moderate": {
+      "min_pop": 60,
+      "max_delta": 0.40,
+      "min_fundamental_score": 60
+    },
+    "aggressive": {
+      "min_pop": 50,
+      "max_delta": 0.50,
+      "min_fundamental_score": 50
+    }
+  },
+  "reporting": {
+    "max_recommendations": 5,
+    "include_charts": false,
+    "send_email": false
+  }
+}
