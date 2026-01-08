@@ -1,0 +1,27 @@
+{
+  "comment": "Sample stock universe - feel free to customize this list with your preferred stocks",
+  "blue_chip_tech": [
+    "AAPL", "MSFT", "GOOGL", "AMZN", "META", "NVDA", "AMD", "INTC", "CSCO", "ORCL"
+  ],
+  "financials": [
+    "JPM", "BAC", "WFC", "GS", "MS", "C", "BLK", "SCHW"
+  ],
+  "healthcare": [
+    "JNJ", "UNH", "PFE", "ABBV", "LLY", "MRK", "TMO", "ABT"
+  ],
+  "consumer": [
+    "WMT", "HD", "NKE", "SBUX", "MCD", "DIS", "COST", "TGT"
+  ],
+  "industrials": [
+    "BA", "CAT", "GE", "UNP", "HON", "LMT", "MMM"
+  ],
+  "energy": [
+    "XOM", "CVX", "COP", "SLB", "EOG"
+  ],
+  "communication": [
+    "T", "VZ", "TMUS", "CMCSA"
+  ],
+  "etfs": [
+    "SPY", "QQQ", "IWM", "DIA"
+  ]
+}
